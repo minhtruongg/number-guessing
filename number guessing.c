@@ -23,7 +23,7 @@ int main() {
         } else if (guess < number) {
             printf("Too low! Try again.\n");
         } else {
-            printf("🎉 Correct! The number was %d.\n", number);
+            printf("Correct! The number was %d.\n", number);
             printf("You guessed it in %d attempts.\n", attempts);
         }
     } while (guess != number);
@@ -31,3 +31,4 @@ int main() {
     printf("Thanks for playing!\n");
     return 0;
 }
+
